@@ -1,3 +1,5 @@
+SoulCare is an AI-powered mental health support application for students.It provides anonymous support, early mental health detection, and real-time counselling using a combination of AI chatbot and human counsellors.
+
 ```js
 Tech Stack Used: 
 Frontend: React JS,Tailwind CSS
